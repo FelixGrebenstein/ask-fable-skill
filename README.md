@@ -4,6 +4,8 @@ Ein Skill für Claude Code und andere Werkzeuge, die Agent Skills lesen, zum Bei
 
 Kein offizielles Anthropic-Produkt.
 
+English version: [README.en.md](README.en.md)
+
 ## Wozu
 
 Claude Code hat einen eingebauten Advisor (`/advisor`). Der rechnet über das Konto ab, mit dem die Session läuft. Dieser Skill ist für den Fall gedacht, dass die Beratung stattdessen über die API laufen soll, etwa um API-Guthaben zu nutzen, während die Session selbst über ein Abo läuft. In einem Werkzeug mit dem Modell eines anderen Anbieters holt er eine zweite Meinung von Claude ein.
